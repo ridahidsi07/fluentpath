@@ -88,17 +88,17 @@ export const AppShell: React.FC<AppShellProps> = ({
               >
                 <rect width="32" height="32" rx="10" fill="var(--pill-active-bg)" />
                 <path
-                  d="M9 10.5H15.5V13.5H12.2V21.5H9V10.5Z"
+                  d="M8.5 10.5H15.2V13.2H11.5V15.1H14.5V17.7H11.5V21.5H8.5V10.5Z"
                   fill="var(--pill-active-fg)"
                 />
                 <path
-                  d="M17.5 10.5H23.2V13.3H20.5V15.2H22.8V17.9H20.5V21.5H17.5V10.5Z"
+                  d="M17.2 10.5H21.2C23.1 10.5 24.3 11.7 24.3 13.8C24.3 15.9 23.1 17.2 21.2 17.2H20.1V21.5H17.2V10.5ZM20.1 13V14.7H20.9C21.4 14.7 21.7 14.4 21.7 13.85C21.7 13.3 21.4 13 20.9 13H20.1Z"
                   fill="#6366F1"
                 />
               </svg>
               <div>
                 <span className="block text-base font-bold tracking-tight text-[var(--text-primary)] leading-none">
-                  LinguaForge
+                  FluentPath
                 </span>
                 <span className="block text-[11px] font-medium text-[var(--text-muted)] mt-1">
                   A1 to B2+ Studio
@@ -255,7 +255,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                 <Menu size={18} strokeWidth={1.75} />
               </button>
               <span className="font-bold text-sm sm:text-base tracking-tight text-[var(--text-primary)] truncate">
-                LinguaForge
+                FluentPath
               </span>
             </div>
 
@@ -413,7 +413,7 @@ export const AppShell: React.FC<AppShellProps> = ({
           <div className="relative z-10 w-72 max-w-[85vw] bg-[var(--bg-surface)] h-full p-5 flex flex-col justify-between">
             <div className="space-y-5">
               <div className="flex items-center justify-between">
-                <span className="text-lg font-bold text-[var(--text-primary)]">LinguaForge</span>
+                <span className="text-lg font-bold text-[var(--text-primary)]">FluentPath</span>
                 <button
                   type="button"
                   onClick={() => setMobileMenuOpen(false)}

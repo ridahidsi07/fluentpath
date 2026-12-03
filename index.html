@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="LinguaForge — Structured active English learning from A1 beginner to B2+ mastery with IPA phonetics, Web Speech audio, and spaced-repetition mistake recovery." />
-    <title>LinguaForge — Active English Mastery (A1 to B2+)</title>
+    <meta name="description" content="FluentPath — Structured active English learning from A1 beginner to B2+ mastery with IPA phonetics, Web Speech audio, and spaced-repetition mistake recovery." />
+    <title>FluentPath — Active English Mastery (A1 to B2+)</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -14,7 +14,7 @@
     <script>
       (function () {
         try {
-          var raw = localStorage.getItem('linguaforge_state_v1');
+          var raw = localStorage.getItem('fluentpath_state_v1') || localStorage.getItem('linguaforge_state_v1');
           var theme = 'light';
           if (raw) {
             var parsed = JSON.parse(raw);

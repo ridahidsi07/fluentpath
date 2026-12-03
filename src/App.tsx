@@ -10,7 +10,7 @@ import { MistakeBankView } from './components/mistakes/MistakeBankView';
 import { SandboxView } from './components/sandbox/SandboxView';
 import { ALL_UNIT_IDS } from './data/curriculum';
 
-const LinguaForgeAppInner: React.FC = () => {
+const FluentPathAppInner: React.FC = () => {
   const { state } = useLearning();
   const [activeTab, setActiveTab] = useState<NavTab>('dashboard');
   const [activeUnitId, setActiveUnitId] = useState<string | null>(null);
@@ -97,7 +97,7 @@ const LinguaForgeAppInner: React.FC = () => {
 export function App() {
   return (
     <LearningProvider>
-      <LinguaForgeAppInner />
+      <FluentPathAppInner />
     </LearningProvider>
   );
 }

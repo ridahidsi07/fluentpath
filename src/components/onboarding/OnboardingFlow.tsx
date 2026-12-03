@@ -85,13 +85,16 @@ export const OnboardingFlow: React.FC<OnboardingFlowProps> = ({
         <div className="flex items-center gap-2.5">
           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
             <rect width="32" height="32" rx="10" fill="var(--pill-active-bg)" />
-            <path d="M9 10.5H15.5V13.5H12.2V21.5H9V10.5Z" fill="var(--pill-active-fg)" />
             <path
-              d="M17.5 10.5H23.2V13.3H20.5V15.2H22.8V17.9H20.5V21.5H17.5V10.5Z"
+              d="M8.5 10.5H15.2V13.2H11.5V15.1H14.5V17.7H11.5V21.5H8.5V10.5Z"
+              fill="var(--pill-active-fg)"
+            />
+            <path
+              d="M17.2 10.5H21.2C23.1 10.5 24.3 11.7 24.3 13.8C24.3 15.9 23.1 17.2 21.2 17.2H20.1V21.5H17.2V10.5ZM20.1 13V14.7H20.9C21.4 14.7 21.7 14.4 21.7 13.85C21.7 13.3 21.4 13 20.9 13H20.1Z"
               fill="#6366F1"
             />
           </svg>
-          <span className="text-lg font-bold tracking-tight">LinguaForge</span>
+          <span className="text-lg font-bold tracking-tight">FluentPath</span>
         </div>
 
         <div className="flex items-center gap-2">
@@ -172,7 +175,7 @@ export const OnboardingFlow: React.FC<OnboardingFlowProps> = ({
                       Take 2-Minute Placement Test
                     </h2>
                     <p className="text-sm text-[var(--text-secondary)] leading-relaxed">
-                      Complete an 8-question progressive diagnostic spanning A1 to B2. LinguaForge unlocks your exact starting CEFR stage automatically.
+                      Complete an 8-question progressive diagnostic spanning A1 to B2. FluentPath unlocks your exact starting CEFR stage automatically.
                     </p>
                   </div>
                 </div>

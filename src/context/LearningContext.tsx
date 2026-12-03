@@ -17,7 +17,8 @@ import type {
   SpeechAccent,
 } from '../types/curriculum';
 
-const STORAGE_KEY = 'linguaforge_state_v1';
+const STORAGE_KEY = 'fluentpath_state_v1';
+const LEGACY_STORAGE_KEY = 'linguaforge_state_v1';
 const STATE_VERSION = 1;
 
 function getTodayIso(): string {
@@ -93,7 +94,9 @@ function loadPersistedState(): LearnerState {
   const fallback = createInitialState();
   if (typeof window === 'undefined') return fallback;
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw =
+      window.localStorage.getItem(STORAGE_KEY) ??
+      window.localStorage.getItem(LEGACY_STORAGE_KEY);
     if (!raw) return fallback;
     const parsed = JSON.parse(raw) as Partial<LearnerState>;
     if (!parsed || typeof parsed !== 'object') return fallback;
